@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin – GasKita</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><meta name="robots" content="noindex"></head><body>
+<section id="loginView" class="login"><h1 style="font-size:2rem">Admin GasKita</h1>
+<p class="note warn">Login ini hanya demonstrasi di sisi browser dan <strong>tidak aman</strong>. Produksi nyata memerlukan backend, database, autentikasi aman, dan pemrosesan pesanan di server.</p>
+<form id="loginForm"><label>Username<input name="u" autocomplete="username" required></label><label>Password<input name="p" type="password" autocomplete="current-password" required></label>
+<p class="err" id="loginErr" role="alert"></p><button class="btn full">Masuk</button></form><p class="note">Demo: admin / gaskita2026 · <a href="index.html">← Ke toko</a></p></section>
+<div id="app" class="adm" hidden><nav class="side" aria-label="Admin"><strong class="logo" style="color:#fff;display:block;margin-bottom:12px">GasKita</strong>
+<button data-tab="ov" class="on">Ringkasan</button><button data-tab="pr">Produk</button><button data-tab="or">Pesanan</button><button data-tab="po">Microblog</button><button data-tab="se">Pengaturan</button><button id="out">Keluar</button></nav>
+<div class="main"><p class="note warn">Data tersimpan hanya di browser ini (localStorage) dan tidak disinkronkan antar perangkat.</p><div id="view"></div></div></div>
+<dialog id="dlg"><form id="dform" novalidate><div class="phead"><h2 id="dtitle"></h2><button type="button" class="x" id="dx" aria-label="Tutup">✕</button></div><div id="dfields"></div><p class="err" id="derr" role="alert"></p><button class="btn full" style="margin-top:12px">Simpan</button></form></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="js/store.js"></script><script src="js/admin.js"></script></body></html>
